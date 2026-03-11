@@ -1,0 +1,9 @@
+{
+  "name": "Copy of ImageTran",
+  "description": "高階 HTTPS 圖片上傳服務與桌面 GUI 整合專案，提供安全、高效的行動端相機上傳方案。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": false,
+    "outDir": "./",
+    "allowImportingTsExtensions": false
+  },
+  "include": ["server.ts"],
+  "exclude": [] 
+}
